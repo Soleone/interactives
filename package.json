@@ -1,0 +1,42 @@
+{
+  "name": "@soleone/interactives",
+  "version": "0.1.0",
+  "description": "How the Interactives Unreal plugin's doors, gates, elevators and bridges move, for three.js.",
+  "license": "MIT",
+  "author": "Soleone",
+  "files": [
+    "dist/"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./catalog.json": "./dist/catalog.json",
+    "./recordings.json": "./dist/recordings.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json && cp src/*.json dist/",
+    "check": "vp check",
+    "test": "vp test run",
+    "prepack": "pnpm build",
+    "release": "release-it"
+  },
+  "devDependencies": {
+    "@release-it/conventional-changelog": "^12.0.2",
+    "@types/three": "^0.188.0",
+    "release-it": "^21.1.3",
+    "three": "^0.188.0",
+    "typescript": "~7.1.2",
+    "vite": "catalog:",
+    "vite-plus": "catalog:"
+  },
+  "peerDependencies": {
+    "three": ">=0.187.0"
+  }
+}
