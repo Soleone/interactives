@@ -4,6 +4,10 @@
   "description": "How the Interactives Unreal plugin's doors, gates, elevators and bridges move, for three.js.",
   "license": "MIT",
   "author": "Soleone",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Soleone/interactives.git"
+  },
   "files": [
     "dist/"
   ],
